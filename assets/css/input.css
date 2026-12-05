@@ -76,6 +76,14 @@
   .prose-body p {
     @apply mb-4 leading-relaxed text-slate-600 last:mb-0;
   }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  details[open] > summary [data-spec-chevron] {
+    transform: rotate(180deg);
+  }
 }
 
 @layer utilities {
