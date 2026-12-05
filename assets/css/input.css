@@ -91,6 +91,34 @@
     transition: opacity 0.6s ease, transform 0.6s ease;
   }
 
+  .whatsapp-float {
+    @apply fixed bottom-5 right-5 z-[90] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg;
+    animation: whatsapp-bounce 2.8s ease-in-out infinite;
+  }
+
+  .whatsapp-float:hover {
+    @apply -translate-y-1 shadow-xl;
+  }
+
+  .whatsapp-icon {
+    @apply relative h-8 w-8;
+  }
+
+  .whatsapp-pulse {
+    @apply absolute inset-0 rounded-full bg-[#25D366];
+    animation: whatsapp-pulse 2.2s ease-out infinite;
+  }
+
+  @keyframes whatsapp-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+
+  @keyframes whatsapp-pulse {
+    0% { transform: scale(1); opacity: 0.55; }
+    70%, 100% { transform: scale(1.55); opacity: 0; }
+  }
+
   .js .reveal:not(.is-visible) {
     opacity: 0;
     transform: translateY(24px);
@@ -109,6 +137,11 @@
 
     .reveal {
       transition: none;
+    }
+
+    .whatsapp-float,
+    .whatsapp-pulse {
+      animation: none;
     }
   }
 }

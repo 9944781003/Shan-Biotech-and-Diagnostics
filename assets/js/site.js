@@ -9,6 +9,23 @@
   }
 
   ready(function () {
+    /* Floating WhatsApp contact button */
+    if (!doc.querySelector("[data-whatsapp-chat]")) {
+      var whatsappLink = doc.createElement("a");
+      whatsappLink.href = "https://wa.me/919841433483";
+      whatsappLink.target = "_blank";
+      whatsappLink.rel = "noopener";
+      whatsappLink.setAttribute("data-whatsapp-chat", "");
+      whatsappLink.setAttribute("aria-label", "Chat with Shan Biotech on WhatsApp");
+      whatsappLink.className = "whatsapp-float";
+      whatsappLink.innerHTML =
+        '<span class="whatsapp-pulse" aria-hidden="true"></span>' +
+        '<svg class="whatsapp-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">' +
+        '<path fill="currentColor" d="M16.01 3C8.82 3 3 8.82 3 16c0 2.29.59 4.51 1.72 6.48L3 29l6.67-1.68A13 13 0 0 0 16 29c7.18 0 13-5.82 13-13S23.19 3 16.01 3zm7.62 18.37c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.42-.15-.56-.17-1.28-.42-2.2-.82-3.87-1.67-6.4-5.57-6.59-5.83-.19-.26-1.57-2.09-1.57-3.99 0-1.89.99-2.82 1.34-3.21.35-.38.77-.48 1.03-.48h.74c.24.01.56-.09.87.67.32.77 1.09 2.66 1.18 2.85.1.19.16.42.03.67-.13.26-.19.42-.38.64-.19.22-.4.5-.57.67-.19.19-.39.4-.17.77.22.38.98 1.62 2.11 2.62 1.45 1.29 2.67 1.69 3.05 1.88.38.19.61.16.83-.1.22-.26.96-1.12 1.22-1.5.26-.38.51-.32.87-.19.35.13 2.24 1.06 2.62 1.25.38.19.64.29.74.45.1.16.1.93-.22 1.83z"/>' +
+        '</svg>';
+      doc.body.appendChild(whatsappLink);
+    }
+
     /* Active navigation link */
     var path = window.location.pathname.split("/").pop() || "index.html";
     doc.querySelectorAll("[data-nav]").forEach(function (link) {
