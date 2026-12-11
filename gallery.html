@@ -27,25 +27,13 @@
 <body class="bg-white">
 
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[110] focus:rounded-full focus:bg-brand-600 focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-white">Skip to content</a>
-  <div class="bg-brand-950 text-white">
-    <div class="mx-auto flex max-w-8xl flex-col gap-1 px-4 py-2 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-      <p class="flex items-center gap-2 text-slate-200">
-        <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <span>Medical diagnostics instruments, reagents &amp; service across Tamil Nadu &amp; Puducherry</span>
-      </p>
-      <div class="flex flex-wrap items-center gap-x-5 gap-y-1 text-slate-200">
-        <a class="flex items-center gap-1.5 transition hover:text-white" href="tel:+914424816330"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>044-24816330</span></a>
-        <a class="hidden items-center gap-1.5 transition hover:text-white sm:flex" href="mailto:shanbiotechsiva@gmail.com"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span class="hidden sm:inline">shanbiotechsiva@gmail.com</span></a>
-      </div>
-    </div>
-  </div>
-  <header id="site-header" class="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur transition-shadow">
+  <header id="site-header" data-overlay-header="on-dark" class="fixed inset-x-0 top-0 z-50 transition-colors">
     <div class="mx-auto flex max-w-8xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
       <a href="index.html" class="flex min-w-0 items-center gap-2 sm:gap-3" aria-label="Shan Biotech &amp; Diagnostics home">
-        <img src="assets/img/logo/logo.png" alt="Shan Biotech & Diagnostics" class="h-10 w-auto max-w-[130px] shrink-0 object-contain sm:h-11 sm:max-w-[170px] xl:h-12 xl:max-w-[190px]">
+        <img src="assets/img/logo/logo.png" alt="Shan Biotech & Diagnostics" class="brand-logo h-10 w-auto max-w-[130px] shrink-0 object-contain sm:h-11 sm:max-w-[170px] xl:h-12 xl:max-w-[190px]">
         <span class="flex min-w-0 flex-col leading-tight">
-          <span class="truncate font-display text-[11px] font-extrabold uppercase tracking-tight text-slate-900 sm:text-sm xl:text-base">Shan Biotech</span>
-          <span class="truncate text-[9px] font-semibold uppercase tracking-[0.16em] text-brand-600 sm:text-[10px] xl:text-xs">and Diagnostic</span>
+          <span class="brand-wordmark truncate font-display text-[11px] font-extrabold uppercase tracking-tight text-slate-900 sm:text-sm xl:text-base">Shan Biotech</span>
+          <span class="brand-subword truncate text-[9px] font-semibold uppercase tracking-[0.16em] text-brand-600 sm:text-[10px] xl:text-xs">and Diagnostic</span>
         </span>
       </a>
       <nav class="hidden items-center gap-1 lg:flex" aria-label="Primary">
@@ -62,6 +50,7 @@
             <a href="thermofisher.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/thermofisher.svg" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Thermo Fisher Scientific</span></a>
             <a href="biomerieux.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/biomerieux.svg" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>bioMerieux</span></a>
             <a href="swelab.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/swelab.png" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Swelab Hematology</span></a>
+            <a href="invitronix.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/invitronix.png" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Invitronix</span></a>
             <!-- <a href="transasiabiomedical.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/transasia.svg" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Transasia Bio-Medicals</span></a> -->
           </div>
         </div>
@@ -70,6 +59,9 @@
     
       </nav>
       <div class="hidden items-center gap-2 lg:flex">
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Shan%20Biotech%20%26%20Diagnostics%2C%20Shan%20Tower%2C%208%20Baskara%20Street%2C%20Rangarajapuram%2C%20Kodambakkam%2C%20Chennai%20600024&amp;travelmode=driving" data-directions target="_blank" rel="noopener" class="nav-icon-btn" aria-label="Get directions to Shan Biotech &amp; Diagnostics" title="Get directions">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>
+        </a>
         <a href="tel:+914424816330" class="btn btn-primary btn-sm">
           <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>Call us</span>
@@ -92,9 +84,11 @@
           <a href="thermofisher.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Thermo Fisher Scientific</a>
           <a href="biomerieux.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">bioMerieux</a>
           <a href="swelab.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Swelab Hematology</a>
+          <a href="invitronix.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Invitronix</a>
           <!-- <a href="transasiabiomedical.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Transasia Bio-Medicals</a> -->
         </div>
-        <a href="tel:+914424816330" class="btn btn-primary mt-3 w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call 044-24816330</span></a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Shan%20Biotech%20%26%20Diagnostics%2C%20Shan%20Tower%2C%208%20Baskara%20Street%2C%20Rangarajapuram%2C%20Kodambakkam%2C%20Chennai%20600024&amp;travelmode=driving" data-directions target="_blank" rel="noopener" class="btn btn-outline mt-3 flex w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg> Get directions</a>
+        <a href="tel:+914424816330" class="btn btn-primary mt-3 flex w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call 044-24816330</span></a>
       </nav>
     </div>
   </header>
@@ -103,11 +97,20 @@
   <section class="relative overflow-hidden bg-brand-950 text-white">
     <div class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand-500/20 blur-3xl"></div>
     <div class="pointer-events-none absolute -bottom-32 left-1/4 h-72 w-72 rounded-full bg-teal-400/10 blur-3xl"></div>
-    <div class="relative mx-auto max-w-8xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
-      <nav class="flex items-center gap-2 text-xs font-medium text-slate-400" aria-label="Breadcrumb"><a href="index.html" class="transition hover:text-white">Home</a><span class="text-slate-500">/</span><span class="text-brand-200">Gallery</span></nav>
-      <span class="mt-6 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-100 ring-1 ring-inset ring-white/15">Gallery</span>
-      <h1 class="mt-5 max-w-3xl text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">Inside Shan Biotech &amp; Diagnostics</h1>
-      <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300">Photos of our office, storage and service facilities, plus recognitions from our manufacturing partners.</p>
+    <div class="relative mx-auto grid max-w-8xl items-center gap-10 px-4 pt-24 pb-14 sm:px-6 sm:pt-28 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:pt-28 lg:pb-20">
+      <div>
+        <nav class="flex items-center gap-2 text-xs font-medium text-slate-400" aria-label="Breadcrumb"><a href="index.html" class="transition hover:text-white">Home</a><span class="text-slate-500">/</span><span class="text-brand-200">Gallery</span></nav>
+        <span class="mt-6 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-100 ring-1 ring-inset ring-white/15">Gallery</span>
+        <h1 class="mt-5 max-w-3xl text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">Inside Shan Biotech &amp; Diagnostics</h1>
+        <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300">Photos of our office, storage and service facilities, plus recognitions from our manufacturing partners.</p>
+      </div>
+      <div class="banner-visual relative mx-auto mt-2 w-full max-w-lg lg:mx-0 lg:mt-0 lg:max-w-none">
+        <div class="banner-glow pointer-events-none absolute -inset-6 rounded-[2.5rem] bg-gradient-to-tr from-brand-500/30 via-teal-400/15 to-transparent blur-2xl" aria-hidden="true"></div>
+        <div class="banner-frame relative aspect-[16/9] overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/15 lg:aspect-auto lg:h-[19rem]">
+          <img src="assets/img/banner-optimized.webp" alt="Shan Biotech &amp; Diagnostics office and service facilities" width="1600" height="900" loading="eager" decoding="async" class="h-full w-full object-cover">
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-brand-950/45 via-transparent to-transparent" aria-hidden="true"></div>
+        </div>
+      </div>
     </div>
   </section>
 

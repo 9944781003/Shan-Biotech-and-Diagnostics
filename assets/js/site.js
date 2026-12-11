@@ -44,8 +44,66 @@
         menuBtn.setAttribute("aria-expanded", String(open));
         menuBtn.querySelector("[data-icon-open]").classList.toggle("hidden", open);
         menuBtn.querySelector("[data-icon-close]").classList.toggle("hidden", !open);
+        var hdr = doc.getElementById("site-header");
+        if (hdr && hdr.hasAttribute("data-overlay-header")) {
+          hdr.classList.toggle("bg-white", open || window.scrollY > 8);
+        }
       });
     }
+
+    /* Directions links: request location, then open Google Maps in directions mode */
+    var directionsDest =
+      "Shan Biotech & Diagnostics, Shan Tower, 8 Baskara Street, Rangarajapuram, Kodambakkam, Chennai 600024";
+
+    function directionsUrl(origin) {
+      var url = "https://www.google.com/maps/dir/?api=1&destination=" +
+        encodeURIComponent(directionsDest) + "&travelmode=driving";
+      if (origin) url += "&origin=" + origin.lat + "," + origin.lng;
+      return url;
+    }
+
+    function openDirections(origin, win) {
+      var url = directionsUrl(origin);
+      if (win && !win.closed) win.location.replace(url);
+      else window.location.href = url;
+    }
+
+    doc.querySelectorAll("[data-directions]").forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        if (!navigator.geolocation) return;
+        e.preventDefault();
+
+        var win = window.open("about:blank", "_blank");
+        if (win) {
+          win.opener = null;
+          win.document.write("<!doctype html><title>Opening Google Maps</title><body style=\"font-family:system-ui,sans-serif;padding:1.5rem;color:#334155\">Getting your location and opening directions&hellip;</body>");
+          win.document.close();
+        }
+
+        var settled = false;
+        var timer = window.setTimeout(function () {
+          if (settled) return;
+          settled = true;
+          openDirections(null, win);
+        }, 9000);
+
+        navigator.geolocation.getCurrentPosition(
+          function (position) {
+            if (settled) return;
+            settled = true;
+            window.clearTimeout(timer);
+            openDirections({ lat: position.coords.latitude, lng: position.coords.longitude }, win);
+          },
+          function () {
+            if (settled) return;
+            settled = true;
+            window.clearTimeout(timer);
+            openDirections(null, win);
+          },
+          { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 }
+        );
+      });
+    });
 
     /* Products dropdown */
     var productsBtn = doc.getElementById("productsBtn");
@@ -67,16 +125,20 @@
       doc.addEventListener("keydown", function (e) {
         if (e.key === "Escape") setProducts(false);
       });
-      var wrap = productsBtn.parentElement;
-      wrap.addEventListener("mouseenter", function () { setProducts(true); });
-      wrap.addEventListener("mouseleave", function () { setProducts(false); });
     }
 
-    /* Sticky header shadow */
+    /* Sticky header: solid bg for overlay header, shadow for others */
     var header = doc.getElementById("site-header");
     if (header) {
+      var isOverlay = header.hasAttribute("data-overlay-header");
       var onScroll = function () {
-        header.classList.toggle("shadow-soft", window.scrollY > 8);
+        var scrolled = window.scrollY > 8;
+        if (isOverlay) {
+          var menuOpen = mobileMenu && !mobileMenu.classList.contains("hidden");
+          header.classList.toggle("bg-white", scrolled || menuOpen);
+        } else {
+          header.classList.toggle("shadow-soft", scrolled);
+        }
       };
       onScroll();
       window.addEventListener("scroll", onScroll, { passive: true });
@@ -142,6 +204,84 @@
 
       show(0);
       restart();
+    });
+
+    /* Product slider */
+    doc.querySelectorAll("[data-product-slider]").forEach(function (slider) {
+      var track = slider.querySelector("[data-slider-track]");
+      if (!track) return;
+      var slides = Array.prototype.slice.call(track.querySelectorAll("[data-slide]"));
+      if (!slides.length) return;
+      var prev = slider.querySelector("[data-slider-prev]");
+      var next = slider.querySelector("[data-slider-next]");
+      var dotsWrap = slider.querySelector("[data-slider-dots]");
+      var dots = [];
+
+      function gap() {
+        var styles = window.getComputedStyle(track);
+        return parseFloat(styles.columnGap || styles.gap) || 0;
+      }
+
+      function step(dir) {
+        var amount = slides[0].getBoundingClientRect().width + gap();
+        track.scrollBy({ left: dir * amount, behavior: "smooth" });
+      }
+
+      function pageCount() {
+        return Math.max(1, Math.ceil(track.scrollWidth / track.clientWidth));
+      }
+
+      function currentPage() {
+        return Math.min(pageCount() - 1, Math.round(track.scrollLeft / track.clientWidth));
+      }
+
+      function update() {
+        var maxScroll = track.scrollWidth - track.clientWidth;
+        if (prev) prev.disabled = track.scrollLeft <= 1;
+        if (next) next.disabled = track.scrollLeft >= maxScroll - 1;
+        var active = currentPage();
+        dots.forEach(function (dot, i) {
+          var on = i === active;
+          dot.classList.toggle("bg-brand-600", on);
+          dot.classList.toggle("w-6", on);
+          dot.classList.toggle("bg-slate-300", !on);
+          dot.classList.toggle("w-2.5", !on);
+          dot.setAttribute("aria-current", on ? "true" : "false");
+        });
+      }
+
+      function buildDots() {
+        if (!dotsWrap) return;
+        dotsWrap.innerHTML = "";
+        dots = [];
+        var pages = pageCount();
+        for (var i = 0; i < pages; i++) {
+          (function (page) {
+            var dot = doc.createElement("button");
+            dot.type = "button";
+            dot.className = "h-2.5 w-2.5 rounded-full bg-slate-300 transition-all duration-300";
+            dot.setAttribute("aria-label", "Go to page " + (page + 1));
+            dot.addEventListener("click", function () {
+              track.scrollTo({ left: page * track.clientWidth, behavior: "smooth" });
+            });
+            dotsWrap.appendChild(dot);
+            dots.push(dot);
+          })(i);
+        }
+      }
+
+      if (prev) prev.addEventListener("click", function () { step(-1); });
+      if (next) next.addEventListener("click", function () { step(1); });
+      track.addEventListener("scroll", update, { passive: true });
+
+      var resizeTimer = null;
+      window.addEventListener("resize", function () {
+        if (resizeTimer) clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function () { buildDots(); update(); }, 150);
+      });
+
+      buildDots();
+      update();
     });
 
     /* Gallery filtering */

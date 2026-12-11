@@ -29,19 +29,7 @@
 <body class="bg-white">
 
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[110] focus:rounded-full focus:bg-brand-600 focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-white">Skip to content</a>
-  <div class="bg-brand-950 text-white">
-    <div class="mx-auto flex max-w-8xl flex-col gap-1 px-4 py-2 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-      <p class="flex items-center gap-2 text-slate-200">
-        <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        <span>Medical diagnostics instruments, reagents &amp; service across Tamil Nadu &amp; Puducherry</span>
-      </p>
-      <div class="flex flex-wrap items-center gap-x-5 gap-y-1 text-slate-200">
-        <a class="flex items-center gap-1.5 transition hover:text-white" href="tel:+914424816330"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>044-24816330</span></a>
-        <a class="hidden items-center gap-1.5 transition hover:text-white sm:flex" href="mailto:shanbiotechsiva@gmail.com"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span class="hidden sm:inline">shanbiotechsiva@gmail.com</span></a>
-      </div>
-    </div>
-  </div>
-  <header id="site-header" class="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur transition-shadow">
+  <header id="site-header" data-overlay-header="on-light" class="fixed inset-x-0 top-0 z-50 transition-colors">
     <div class="mx-auto flex max-w-8xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
       <a href="index.html" class="flex min-w-0 items-center gap-2 sm:gap-3" aria-label="Shan Biotech &amp; Diagnostics home">
         <img src="assets/img/logo/logo.png" alt="Shan Biotech & Diagnostics" class="h-10 w-auto max-w-[130px] shrink-0 object-contain sm:h-11 sm:max-w-[170px] xl:h-12 xl:max-w-[190px]">
@@ -64,6 +52,7 @@
             <a href="thermofisher.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/thermofisher.svg" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Thermo Fisher Scientific</span></a>
             <a href="biomerieux.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/biomerieux.svg" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>bioMerieux</span></a>
             <a href="swelab.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/swelab.png" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Swelab Hematology</span></a>
+            <a href="invitronix.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/invitronix.png" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Invitronix</span></a>
             <!-- <a href="transasiabiomedical.html" class="flex items-center gap-3 rounded-xl px-3 py-2 text-sm text-slate-700 transition hover:bg-brand-50 hover:text-brand-700"><img src="assets/img/brands/transasia.svg" alt="" class="h-6 w-8 object-contain" loading="lazy"><span>Transasia Bio-Medicals</span></a> -->
           </div>
         </div>
@@ -72,6 +61,9 @@
     
       </nav>
       <div class="hidden items-center gap-2 lg:flex">
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Shan%20Biotech%20%26%20Diagnostics%2C%20Shan%20Tower%2C%208%20Baskara%20Street%2C%20Rangarajapuram%2C%20Kodambakkam%2C%20Chennai%20600024&amp;travelmode=driving" data-directions target="_blank" rel="noopener" class="nav-icon-btn" aria-label="Get directions to Shan Biotech &amp; Diagnostics" title="Get directions">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>
+        </a>
         <a href="tel:+914424816330" class="btn btn-primary btn-sm">
           <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>Call us</span>
@@ -94,17 +86,22 @@
           <a href="thermofisher.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Thermo Fisher Scientific</a>
           <a href="biomerieux.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">bioMerieux</a>
           <a href="swelab.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Swelab Hematology</a>
+          <a href="invitronix.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Invitronix</a>
           <!-- <a href="transasiabiomedical.html" class="block rounded-lg px-4 py-2 text-sm text-slate-600 transition hover:bg-brand-50 hover:text-brand-700">Transasia Bio-Medicals</a> -->
         </div>
-        <a href="tel:+914424816330" class="btn btn-primary mt-3 w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call 044-24816330</span></a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Shan%20Biotech%20%26%20Diagnostics%2C%20Shan%20Tower%2C%208%20Baskara%20Street%2C%20Rangarajapuram%2C%20Kodambakkam%2C%20Chennai%20600024&amp;travelmode=driving" data-directions target="_blank" rel="noopener" class="btn btn-outline mt-3 flex w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg> Get directions</a>
+        <a href="tel:+914424816330" class="btn btn-primary mt-3 flex w-full"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call 044-24816330</span></a>
       </nav>
     </div>
   </header>
   <main id="main">
     <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/60 via-white to-white">
+      <img src="assets/img/hero-image.png" alt="" aria-hidden="true" class="hero-bg pointer-events-none absolute inset-0 h-full w-full object-cover object-center">
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-white via-white/90 to-white/75 lg:to-transparent"></div>
       <div class="pointer-events-none absolute -right-24 top-10 h-72 w-72 rounded-full bg-brand-200/40 blur-3xl"></div>
-      <div class="mx-auto grid max-w-8xl items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-20">
-        <div class="reveal">
+      <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-white/90 to-transparent"></div>
+      <div class="relative z-10 mx-auto grid max-w-8xl items-center gap-12 px-4 pt-24 pb-14 sm:px-6 sm:pt-28 lg:grid-cols-2 lg:px-8 lg:pt-28 lg:pb-20">
+        <div class="reveal max-w-2xl">
           <span class="eyebrow"><svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> Since 2005</span>
           <h1 class="mt-5 text-4xl font-extrabold leading-[1.08] text-slate-900 sm:text-5xl xl:text-6xl">Diagnostics you can <span class="text-brand-600">depend on.</span></h1>
           <p class="mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">Medical diagnostics instruments, reagents and service for hospitals, diagnostic centres and laboratories across Tamil Nadu and Puducherry.</p>
@@ -116,23 +113,8 @@
           <div class="rounded-2xl border border-slate-100 bg-white/70 px-4 py-4 text-center shadow-sm"><dt class="text-2xl font-extrabold text-brand-700">2005</dt><dd class="mt-1 text-[11px] font-medium uppercase tracking-wide text-slate-500">Established</dd></div>
           <div class="rounded-2xl border border-slate-100 bg-white/70 px-4 py-4 text-center shadow-sm"><dt class="text-2xl font-extrabold text-brand-700">5000+</dt><dd class="mt-1 text-[11px] font-medium uppercase tracking-wide text-slate-500">Instrument installations</dd></div>
           <div class="rounded-2xl border border-slate-100 bg-white/70 px-4 py-4 text-center shadow-sm"><dt class="text-2xl font-extrabold text-brand-700">20+</dt><dd class="mt-1 text-[11px] font-medium uppercase tracking-wide text-slate-500">Years of service</dd></div>
-          <div class="rounded-2xl border border-slate-100 bg-white/70 px-4 py-4 text-center shadow-sm"><dt class="text-2xl font-extrabold text-brand-700">6</dt><dd class="mt-1 text-[11px] font-medium uppercase tracking-wide text-slate-500">Brand partners</dd></div>
+          <div class="rounded-2xl border border-slate-100 bg-white/70 px-4 py-4 text-center shadow-sm"><dt class="text-2xl font-extrabold text-brand-700">9</dt><dd class="mt-1 text-[11px] font-medium uppercase tracking-wide text-slate-500">Brand partners</dd></div>
           </dl>
-        </div>
-        <div class="reveal">
-          <div data-carousel class="group relative overflow-hidden rounded-3xl border border-white bg-slate-100 shadow-soft">
-            <div class="relative aspect-[1261/594]">
-              <img data-slide src="assets/img/slider/slider1.png" alt="Diagnostic instrumentation by Shan Biotech" class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700 opacity-100 z-10" loading="eager">
-            <img data-slide src="assets/img/slider/slider2.png" alt="Diagnostic instrumentation by Shan Biotech" class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700" loading="lazy">
-            <img data-slide src="assets/img/slider/slider3.png" alt="Diagnostic instrumentation by Shan Biotech" class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700" loading="lazy">
-            <img data-slide src="assets/img/slider/slider4.png" alt="Diagnostic instrumentation by Shan Biotech" class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700" loading="lazy">
-            <img data-slide src="assets/img/slider/slider5.png" alt="Diagnostic instrumentation by Shan Biotech" class="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700" loading="lazy">
-              <button type="button" data-carousel-prev class="absolute left-3 top-1/2 z-20 -translate-y-1/2 rounded-full bg-slate-950/40 p-2.5 text-white opacity-0 ring-1 ring-white/30 backdrop-blur transition hover:bg-slate-950/60 focus:opacity-100 group-hover:opacity-100" aria-label="Previous slide"><svg class="h-5 w-5 rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-              <button type="button" data-carousel-next class="absolute right-3 top-1/2 z-20 -translate-y-1/2 rounded-full bg-slate-950/40 p-2.5 text-white opacity-0 ring-1 ring-white/30 backdrop-blur transition hover:bg-slate-950/60 focus:opacity-100 group-hover:opacity-100" aria-label="Next slide"><svg class="h-5 w-5 -rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-              <div data-carousel-dots class="absolute bottom-4 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2"></div>
-            </div>
-          </div>
-          <p class="mt-3 text-center text-xs text-slate-400">Trusted instrumentation from leading global manufacturers</p>
         </div>
       </div>
     </section>
@@ -149,8 +131,7 @@
         </div>
         <div class="prose-body reveal">
           <p>We Shan Biotech &amp; Diagnostics were established in 2005 and are in to medical diagnostics instrument supplies and services. We represent many leading manufacturing companies in selective markets with our own team of professionals.</p>
-          <p>Our service network is spread across the state of Tamil Nadu and Puducherry and we are proud to say that we have one of the largest installation bases of instruments in the state of Tamil Nadu. Our range of instruments includes Biochemistry analysers, immunoassay analysers, blood culture systems, 3-part and 5-part hematology analysers, ELISA plate readers and washers, coagulation analysers, electrolyte analysers, urine analysers, microscopes, centrifuges and micropipettes.</p>
-          <p>We also supply biochemistry reagents, ELISA kits, hematology reagents, rapid cards and other laboratory consumables. We are also into turnkey projects like setting up complete diagnostic labs for private diagnostic centres and hospitals.</p>
+<p>Our service network is spread across the state of Tamil Nadu and Puducherry and we are proud to say that we have one of the largest installation bases of instruments in the state of Tamil Nadu. Our range of instruments includes Biochemistry analysers, immunoassay analysers, blood culture systems, 3-part and 5-part hematology analysers, ELISA plate readers and washers, coagulation analysers, electrolyte analysers, urine analysers, hemoglobinometers, microscopes, centrifuges and micropipettes.</p>          <p>We also supply biochemistry reagents, ELISA kits, hematology reagents, rapid cards and other laboratory consumables. We are also into turnkey projects like setting up complete diagnostic labs for private diagnostic centres and hospitals.</p>
           <p>We have a well established service centre catering to Tamil Nadu and Puducherry, proudly handling an instrument installation base of more than 5000 units, promptly supported by our service network.</p>
         </div>
       </div>
@@ -179,18 +160,207 @@
           <h2 id="products-title" class="section-title mt-4">Leading brands, one trusted partner</h2>
           <p class="mt-4 text-sm leading-relaxed text-slate-600">Explore the ranges we supply and support. Each brand page lists the instruments available with features and brochures.</p>
         </div>
-        <a href="gallery.html" class="btn btn-outline shrink-0">View gallery <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <div class="flex items-center gap-2">
+          <button type="button" data-slider-prev aria-label="Previous products" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:border-brand-200 hover:text-brand-700 disabled:cursor-not-allowed disabled:opacity-40"><svg class="h-5 w-5 rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <button type="button" data-slider-next aria-label="Next products" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 shadow-sm transition hover:border-brand-200 hover:text-brand-700 disabled:cursor-not-allowed disabled:opacity-40"><svg class="h-5 w-5 -rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <a href="gallery.html" class="btn btn-outline shrink-0">View gallery <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        </div>
       </div>
-      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <a href="robonik.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/robonik.png" alt="Robonik" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Robonik</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">Biochemistry, ELISA, coagulation and hematology instruments.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
-        <a href="thermofisher.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/thermofisher.svg" alt="Thermo Fisher Scientific" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Thermo Fisher Scientific</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">Finnpipette micropipettes and precision laboratory consumables.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
-        <a href="biomerieux.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/biomerieux.svg" alt="bioMerieux" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">bioMerieux</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">Immunoassay, blood culture and microbiology systems.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
-        <a href="swelab.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/swelab.png" alt="Swelab" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Swelab</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">3-part and 5-part automated hematology analyzers.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
-        <!-- <a href="transasiabiomedical.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/transasia.svg" alt="Transasia Bio-Medicals" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Transasia Bio-Medicals</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">ESR and electrolyte analyzers for clinical laboratories.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a> -->
+
+      <div class="mt-10" data-product-slider>
+        <div data-slider-track class="slider-track flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-1" role="region" aria-label="Product range" tabindex="0">
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/robonik/prietest-touch-plus.jpg" alt="Prietest Touch Plus Biochemistry Analyzer" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Robonik</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Prietest Touch Plus Biochemistry Analyzer</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Advanced RFID-based semi-automated biochemistry analyzer with 200+ test parameters and 5000+ installations across Tamil Nadu.</p>
+                <a href="robonik.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/robonik/read_well_touch.png" alt="Readwell Touch" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Robonik</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Readwell Touch</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Semi-automated ELISA plate reader with colour display; works with any plate or ELISA kit and stores parameters and samples.</p>
+                <a href="robonik.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/robonik/wash-well-plate.jpg" alt="Washwell Plate" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Robonik</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Washwell Plate</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Automated ELISA plate washer with dual-plate built-in incubator, timer, user-programmable tests and flexible wash reservoirs.</p>
+                <a href="robonik.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/thermo/finnipipette-f3.jpg" alt="Finnpipettes F3" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Thermo Fisher Scientific</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Finnpipettes F3</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">World-renowned micropipettes with a light pipetting action, available in fixed and variable volumes at economical pricing.</p>
+                <a href="thermofisher.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/thermo/finnipipette-f2.jpg" alt="Finnpipettes F2" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Thermo Fisher Scientific</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Finnpipettes F2</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Fully autoclavable Finnpipettes with a large vision display in fixed, variable and multi-channel options.</p>
+                <a href="thermofisher.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/thermo/finnipipette-f1.jpg" alt="Finnpipettes F1" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Thermo Fisher Scientific</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Finnpipettes F1</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Advanced micropipetting with silent, effortless volume adjustment in fixed, variable and multi-channel formats.</p>
+                <a href="thermofisher.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/thermo/finnipipette-novus.jpg" alt="Electronic Range of Microtipettes - Novus" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Thermo Fisher Scientific</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Electronic Pipettes &ndash; Novus</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Electronically operated pipettes with 10 pipetting functions and 9 speeds; variable and multi-channel available.</p>
+                <a href="thermofisher.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/thermo/art-tips.jpg" alt="Range of Non-Filter and Filter Tips" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Thermo Fisher Scientific</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Non-Filter / Filter Tips</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Leading laboratory consumables and tips including LABTIPS, QSP, ART and Finntips.</p>
+                <a href="thermofisher.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="https://s7g10.scene7.com/is/image/biomerieux/vidas-kube?qlt=85&amp;wid=1600&amp;ts=1770045832197&amp;dpr=off" alt="VIDAS KUBE" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">bioMerieux</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">VIDAS KUBE</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Flexible, cost-effective automated immunoassay solution delivering fast, reliable results in complete confidence.</p>
+                <a href="biomerieux.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/Biomerieux/backalert.jpg" alt="Bact/Alert" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">bioMerieux</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Bact/Alert</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Fully automated colourimetric blood culture system with modular, upgradable capacity to meet growing demand.</p>
+                <a href="biomerieux.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="https://s7g10.scene7.com/is/image/biomerieux/vitek-compact-pro?qlt=85&amp;wid=1600&amp;ts=1727119636400&amp;dpr=off" alt="Vitek Compact Pro" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">bioMerieux</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Vitek Compact Pro</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Fully automated ID-AST system using broth micro-dilution, colorimetric ID and turbidometric susceptibility testing.</p>
+                <a href="biomerieux.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/swelab/swelab-alfa-plus-final.png" alt="Swelab Alfa Plus 3PDA" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Swelab</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Swelab Alfa Plus (3PDA)</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">Fully automated 3-part hematology analyzer with maintenance-free shear-valve technology, 22 parameters and 60 tests/hour.</p>
+                <a href="swelab.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article data-slide class="snap-start shrink-0 basis-full sm:basis-1/2 lg:basis-1/3">
+            <div class="card group flex h-full flex-col overflow-hidden">
+              <div class="relative aspect-[4/3] overflow-hidden bg-slate-50">
+                <img src="assets/img/products/swelab/swelab-lumi.png" alt="Swelab Lumi 5PDA" loading="lazy" class="h-full w-full object-contain p-6 transition duration-500 group-hover:scale-105">
+              </div>
+              <div class="flex flex-1 flex-col p-5">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-600">Swelab</span>
+                <h3 class="mt-2 text-base font-semibold leading-snug text-slate-900">Swelab Lumi (5PDA)</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-500 line-clamp-3">60 samples/hour in CBC mode with 29 parameters and a very economical cost per test.</p>
+                <a href="swelab.html" class="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-brand-600 transition hover:text-brand-800">View range <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div data-slider-dots class="mt-6 flex flex-wrap justify-center gap-2"></div>
       </div>
     </section>
 
     
+  <section class="border-t border-slate-100 bg-slate-50/70" aria-labelledby="shop-brand-title">
+    <div class="mx-auto max-w-8xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div class="max-w-2xl reveal">
+        <span class="eyebrow">Shop by brand</span>
+        <h2 id="shop-brand-title" class="section-title mt-4">Explore products by brand</h2>
+        <p class="mt-4 text-sm leading-relaxed text-slate-600">Select a brand to browse its full range of instruments, features and downloadable brochures.</p>
+      </div>
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 reveal">
+        <a href="robonik.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/robonik.png" alt="Robonik" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Robonik</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">Biochemistry, ELISA, coagulation and hematology instruments.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a href="thermofisher.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/thermofisher.svg" alt="Thermo Fisher Scientific" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Thermo Fisher Scientific</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">Finnpipette micropipettes and precision laboratory consumables.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a href="biomerieux.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/biomerieux.svg" alt="bioMerieux" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">bioMerieux</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">Immunoassay, blood culture and microbiology systems.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a href="swelab.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/swelab.png" alt="Swelab" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Swelab</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">3-part and 5-part automated hematology analyzers.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a href="transasiabiomedical.html" class="card group flex items-center gap-4 p-5"><span class="flex h-16 w-20 shrink-0 items-center justify-center rounded-xl bg-slate-50 p-2"><img src="assets/img/brands/transasia.svg" alt="Transasia Bio-Medicals" loading="lazy" class="max-h-10 w-auto max-w-full object-contain"></span><span class="min-w-0"><span class="block text-sm font-semibold text-slate-900">Transasia Bio-Medicals</span><span class="mt-1 block text-xs leading-relaxed text-slate-500">ESR and electrolyte analyzers for clinical laboratories.</span></span><svg class="h-4 w-4 shrink-0 text-brand-500 transition group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
   <section class="mx-auto max-w-8xl px-4 py-16 sm:px-6 lg:px-8">
     <div class="relative overflow-hidden rounded-3xl bg-brand-700 px-6 py-12 text-white sm:px-12 lg:px-16">
       <div class="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/10 blur-2xl"></div>
@@ -204,6 +374,7 @@
         <div class="flex flex-wrap gap-3">
           <a href="contact.html" class="btn bg-white text-brand-700 hover:-translate-y-0.5 hover:bg-brand-50">Contact us <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
           <a href="tel:+914424816330" class="btn btn-light"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 044-24816330</a>
+          <a href="https://www.indiamart.com/shan-biotech-diagnostics" target="_blank" rel="noopener" class="btn bg-white text-brand-700 hover:-translate-y-0.5 hover:bg-brand-50" aria-label="Shop Shan Biotech &amp; Diagnostics on IndiaMART (opens in a new tab)"><img src="assets/img/brands/indiamart.png" alt="IndiaMART" width="203" height="43" loading="lazy" class="h-5 w-auto"></a>
         </div>
       </div>
     </div>
@@ -217,7 +388,7 @@
         <h2 id="brands-title" class="mt-4 text-2xl font-bold text-slate-900 sm:text-3xl">Companies We Promote</h2>
         <p class="mx-auto mt-3 max-w-2xl text-sm text-slate-500">Authorised sales and service support for leading diagnostics manufacturers.</p>
       </div>
-      <div class="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
+      <div class="mt-9 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5 xl:grid-cols-9">
         <a href="https://www.thermofisher.com" target="_blank" rel="noopener" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="Thermo Fisher Scientific"><img src="assets/img/brands/thermofisher.svg" alt="Thermo Fisher Scientific" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
         <a href="https://www.biomerieux.com/in" target="_blank" rel="noopener" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="bioMerieux"><img src="assets/img/brands/biomerieux.svg" alt="bioMerieux" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
         <a href="https://boule.com/human-and-veterinary/swelab" target="_blank" rel="noopener" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="Swelab"><img src="assets/img/brands/swelab.png" alt="Swelab" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
@@ -225,6 +396,8 @@
         <a href="https://invitronix.in" target="_blank" rel="noopener" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="Invitronix"><img src="https://invitronix.in/wp-content/uploads/2024/07/Invitronix-Logo-with-Quality-Precision-Services.png" alt="Invitronix" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
         <a href="robonik.html" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="Robonik"><img src="assets/img/brands/robonik.png" alt="Robonik" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
         <a href="https://www.horiba.com/" target="_blank" rel="noopener" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="HORIBA"><img src="https://static.horiba.com/typo3conf/ext/hor_layout/Resources/Public/img/logo.svg" alt="HORIBA" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
+        <a href="https://altona-diagnostics.com/" target="_blank" rel="noopener" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="Altona Diagnostics"><img src="assets/img/brands/altona.svg" alt="Altona Diagnostics" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
+        <a href="https://metasystems-international.com/en/contact/regions/india/" target="_blank" rel="noopener" class="group flex h-24 items-center justify-center rounded-2xl border border-slate-200 bg-white px-5 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-soft" aria-label="MetaSystems"><img src="assets/img/brands/metasystems.svg" alt="MetaSystems" loading="lazy" class="max-h-10 w-auto max-w-full object-contain opacity-80 grayscale transition duration-300 group-hover:opacity-100 group-hover:grayscale-0"></a>
       </div>
     </div>
   </section>
