@@ -5,7 +5,9 @@
   "description": "Shan Biotech & Diagnostics - medical diagnostics equipment website",
   "scripts": {
     "build:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --minify",
-    "watch:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --watch"
+    "watch:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --watch",
+    "build:sitemap": "node scripts/generate-sitemap.mjs",
+    "build": "npm run build:css && npm run build:sitemap"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.17"

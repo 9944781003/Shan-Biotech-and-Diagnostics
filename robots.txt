@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /404.html
+Disallow: /email.php
+
+Sitemap: https://shanbiotech.com/sitemap.xml

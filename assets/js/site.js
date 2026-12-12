@@ -27,13 +27,55 @@
     }
 
     /* Active navigation link */
-    var path = window.location.pathname.split("/").pop() || "index.html";
+    function pageSlug(value) {
+      if (!value) return "index";
+      var clean = value.split("#")[0].split("?")[0].replace(/\/+$/, "");
+      var parts = clean.split("/");
+      var last = parts[parts.length - 1] || "index";
+      return last.replace(/\.html$/i, "") || "index";
+    }
+    function linkSlug(link) {
+      var href = link.getAttribute("href");
+      if (!href || href.charAt(0) === "#" || /^(tel:|mailto:|https?:)/i.test(href)) return null;
+      var resolver = doc.createElement("a");
+      resolver.href = href;
+      return pageSlug(resolver.pathname);
+    }
+    var slug = pageSlug(window.location.pathname);
     doc.querySelectorAll("[data-nav]").forEach(function (link) {
-      if (link.getAttribute("data-nav") === path) {
+      if (pageSlug(link.getAttribute("data-nav")) === slug) {
         link.classList.add("nav-link-active");
         link.setAttribute("aria-current", "page");
       }
     });
+    var productsBtn = doc.getElementById("productsBtn");
+    var productsMenu = doc.getElementById("productsMenu");
+    if (productsBtn && productsMenu) {
+      var productLinks = Array.prototype.slice.call(productsMenu.querySelectorAll("a[href]"));
+      var productPageSlugs = ["robonik", "thermofisher", "biomerieux", "swelab", "invitronix", "transasiabiomedical"];
+      var inProducts = productPageSlugs.indexOf(slug) !== -1 || productLinks.some(function (link) {
+        return linkSlug(link) === slug;
+      });
+      if (inProducts) {
+        productsBtn.classList.add("nav-link-active");
+        productsBtn.setAttribute("aria-current", "page");
+      }
+      productLinks.forEach(function (link) {
+        if (linkSlug(link) === slug) {
+          link.classList.add("nav-link-active");
+          link.setAttribute("aria-current", "page");
+        }
+      });
+    }
+    var mobileNav = doc.getElementById("mobileMenu");
+    if (mobileNav) {
+      Array.prototype.slice.call(mobileNav.querySelectorAll("a[href]")).forEach(function (link) {
+        if (linkSlug(link) === slug) {
+          link.classList.add("nav-link-active");
+          link.setAttribute("aria-current", "page");
+        }
+      });
+    }
 
     /* Mobile menu */
     var menuBtn = doc.getElementById("menuBtn");
